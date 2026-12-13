@@ -1,0 +1,134 @@
+
+.hero {
+    width: 90%;
+    margin: 8px auto 0;
+    padding: 28px 20px;
+    background-color: #e6e0ec;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    box-sizing: border-box;
+}
+
+.hero_text1 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2f2a33;
+}
+
+.hero_text1::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #7a6a8a;
+}
+
+.hero_title {
+    margin: 0 0 18px;
+    font-size: clamp(2.6rem, 12vw, 3.4rem);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    color: #2f2a33;
+}
+
+.hero_text {
+    margin: 0 0 24px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #4a4550;
+}
+
+.hero_actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 22px;
+}
+
+.hero_btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background-color: #2f2a33;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero_btn:hover {
+    background-color: #4a4550;
+}
+
+.hero_link {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #2f2a33;
+    text-decoration: none;
+}
+
+.hero_link:hover {
+    text-decoration: underline;
+}
+
+.hero_visual {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.hero_img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    display: block;
+}
+
+.hero_caption {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b6470;
+    text-align: center;
+}
+
+@media (width>=768px) {
+    .hero {
+        flex-direction: row;     
+        align-items: center;
+        justify-content: space-between;
+        padding: 48px 48px;
+        border-radius: 32px;
+        gap: 32px;
+    }
+    .hero_content {
+        flex: 1 1 55%;
+    }
+    .hero_text1 {
+        font-size: 1.2rem;
+    }
+    .hero_title {
+        font-size: clamp(3rem, 6vw, 4.5rem);
+    }
+    .hero_text {
+        font-size: 1.1rem;
+    }
+    .hero_visual {
+        flex: 1 1 40%;
+    }
+    .hero_img {
+        max-width: 420px;
+    }
+}

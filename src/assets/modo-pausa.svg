@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="Inter, system-ui, Arial, sans-serif">
+  <rect width="480" height="320" fill="#dedfea"/>
+  <!-- sombra -->
+  <rect x="64" y="94" width="370" height="170" rx="10" fill="#b9b6cc"/>
+  <!-- ventana -->
+  <rect x="50" y="80" width="370" height="170" rx="10" fill="#f4f2f7" stroke="#2f2a36" stroke-width="1.5"/>
+  <line x1="50" y1="112" x2="420" y2="112" stroke="#2f2a36" stroke-width="1.2"/>
+  <g stroke="#2f2a36" stroke-width="1.2" fill="none">
+    <circle cx="68" cy="96" r="4"/>
+    <circle cx="83" cy="96" r="4"/>
+    <circle cx="98" cy="96" r="4"/>
+  </g>
+  <text x="235" y="99" font-size="9" font-weight="600" text-anchor="middle" fill="#5a5463">modo pausa</text>
+  <!-- contenido -->
+  <text x="74" y="170" font-size="44" font-weight="800" letter-spacing="-2" fill="#2f2a36">Respira.</text>
+  <text x="74" y="194" font-size="11" fill="#5a5463">No pasa nada por parar.</text>
+  <rect x="74" y="210" width="84" height="24" rx="12" fill="#2f2a36"/>
+  <text x="116" y="226" font-size="10" font-weight="600" text-anchor="middle" fill="#ffffff">Nueva pausa</text>
+  <!-- círculo de respiración -->
+  <circle cx="350" cy="184" r="42" fill="#dedfea" stroke="#2f2a36" stroke-width="1.2"/>
+  <circle cx="350" cy="184" r="26" fill="#e6e0eb" stroke="#2f2a36" stroke-width="1.2"/>
+  <circle cx="350" cy="184" r="12" fill="#ddb7b4" stroke="#2f2a36" stroke-width="1.2"/>
+  <text x="454" y="300" font-size="11" font-weight="700" letter-spacing="1" text-anchor="end" fill="#2f2a36">02:00</text>
+</svg>
