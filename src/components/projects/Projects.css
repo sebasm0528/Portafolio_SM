@@ -1,0 +1,104 @@
+.projects {
+    width: 90%;
+    max-width: 1200px;
+    margin: 32px auto 48px;
+}
+
+.projects_label {
+    margin: 0 0 10px;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.projects_title {
+    margin: 0 0 28px;
+    font-size: clamp(2rem, 8vw, 2.8rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.projects_cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card_img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card_body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.card_title {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.card_description {
+    margin: 0;
+    line-height: 1.5;
+    color: var(--text-soft);
+    font-size: 0.95rem;
+}
+
+.card_tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+}
+
+.card_tag {
+    padding: 3px 10px;
+    background-color: var(--surface);
+    border-radius: 6px;
+    font-size: 0.75rem;
+    color: var(--text-soft);
+}
+
+.card_buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.card_link {
+    padding: 7px 16px;
+    border: 1px solid var(--text);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.card_link:hover {
+    background-color: var(--text);
+    color: #fff;
+}
+
+@media (width>=768px) {
+    .projects_cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

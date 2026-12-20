@@ -19,14 +19,13 @@ const Main = () => {
           </p>
 
           <div className="hero_actions">
-            <a href="#proyectos" className="hero_btn">Ver mis proyectos</a>
-            <a href="#sobre-mi" className="hero_link">Un poco sobre mí</a>
+            <a href="#project" className="hero_btn">Ver mis proyectos</a>
+            <a href="#about" className="hero_link">Un poco sobre mí</a>
           </div>
         </div>
 
         <figure className="hero_visual">
-          <img src={heroImg} alt="smile" className="hero_img" />
-          <figcaption className="hero_caption">Fig. 01 / No todo tiene que ser serio</figcaption>
+          <img src={heroImg} alt="terminal" className="hero_img" />
         </figure>
       </section>
     </main>

@@ -1,0 +1,90 @@
+.registro {
+    width: 90%;
+    max-width: 1200px;
+    margin: 32px auto 48px;
+    display: flex;
+    justify-content: center;
+}
+
+.registro_card {
+    width: 100%;
+    max-width: 460px;
+    padding: 28px 24px;
+    background-color: var(--surface);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.registro_label {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.registro_title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.registro_text {
+    margin: 0 0 6px;
+    color: var(--text-soft);
+}
+
+.registro_field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.registro_field input {
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background-color: var(--card);
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: var(--text);
+}
+
+.registro_field input:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+}
+
+.registro_btn {
+    text-align: center;
+    margin-top: 6px;
+    padding: 12px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--text);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.registro_btn:hover {
+    background-color: var(--accent);
+}
+
+.registro_footer {
+    margin: 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-soft);
+}
+
+.registro_footer a {
+    font-weight: 600;
+    color: var(--text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

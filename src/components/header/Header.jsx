@@ -1,4 +1,5 @@
 import './Header.css'
+import { Link } from 'react-router'
 import logo from '../../assets/logo_header.svg'
 
 const Header = () => {
@@ -12,9 +13,11 @@ const Header = () => {
                 <p className="header_logo">Sebastian M.</p>
             </div>
             <ul className="header_menu">
-                <li><a href="#">Proyectos</a></li>
-                <li><a href="#">Sobre mí</a></li>
-                <li><a href="#" className="header_btn">Contacto</a></li>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#project">Proyectos</a></li>
+                <li><a href="#about">Sobre mi</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><Link to="/login" className="header_btn">Ingresar</Link></li>
             </ul>
         </nav>
     </header>

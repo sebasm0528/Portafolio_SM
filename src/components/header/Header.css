@@ -5,6 +5,7 @@ header {
 
 .header_container {
     width: 90%;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 16px 0;
     display: flex;
@@ -93,4 +94,11 @@ header {
     .header_btn {
         padding: 10px 20px;
     }
+}
+
+.header_menu a.active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
 }
