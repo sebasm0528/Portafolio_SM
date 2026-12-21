@@ -9,7 +9,7 @@ const Footer = () => {
                 <p className="footer_text">
                     Si tienes una idea o un proyecto de software, escríbeme.
                 </p>
-                <a href="mailto:hola@example.com" className="footer_btn">hola@example.com</a>
+                <a href="#" className="footer_btn">hola@example.com</a>
 
                 <div className="footer_bottom">
                     <p className="footer_copy">Derechos reservados &copy;</p>
